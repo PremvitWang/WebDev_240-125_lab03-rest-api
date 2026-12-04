@@ -1,0 +1,264 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "lab03",
+  "collectionId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+  "dateExported": "2026-12-04T18:35:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "4a93dcd4-e545-4277-8f5d-5bb728e5e601",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "01 happy - create category",
+      "url": "http://localhost:3000/categories",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"name\":\"Cable\"}",
+        "form": []
+      }
+    },
+    {
+      "_id": "dcfd9cbb-692a-4db9-968d-6189812f3e0b",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "02 happy - create product",
+      "url": "http://localhost:3000/products",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"name\":\"USB Cable\",\"price\":200,\"stock\":10,\"categoryId\":3}",
+        "form": []
+      }
+    },
+    {
+      "_id": "164b03ea-7701-4192-b4af-97868d1c8740",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "03 happy - list products",
+      "url": "http://localhost:3000/products",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "14a8c6c9-6e78-4bde-8baf-515cd4a42f16",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "04 happy - update price",
+      "url": "http://localhost:3000/products/5",
+      "method": "PATCH",
+      "sortNum": 40000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"price\":250}",
+        "form": []
+      }
+    },
+    {
+      "_id": "9e28224c-1bd8-40ba-a9f5-5c2898799dba",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "05 happy - stock in +5",
+      "url": "http://localhost:3000/products/5/stock",
+      "method": "PATCH",
+      "sortNum": 50000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"quantity\":5}",
+        "form": []
+      }
+    },
+    {
+      "_id": "36853a9b-2d07-4728-975a-92476330bcf0",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "06 happy - stock out -2",
+      "url": "http://localhost:3000/products/5/stock",
+      "method": "PATCH",
+      "sortNum": 60000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"quantity\":-2}",
+        "form": []
+      }
+    },
+    {
+      "_id": "e0c47d50-35d6-4651-a10e-0b1cf12b6cec",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "07 happy - category summary",
+      "url": "http://localhost:3000/categories/summary",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "6fd4ea19-ba16-48f0-8255-9162032f1fe2",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "08 happy - delete product",
+      "url": "http://localhost:3000/products/5",
+      "method": "DELETE",
+      "sortNum": 80000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "f6ca032e-9339-4e40-8c02-7d46ec30dd7e",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "09 negative - price < 0 (400)",
+      "url": "http://localhost:3000/products",
+      "method": "POST",
+      "sortNum": 90000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"name\":\"X\",\"price\":-50,\"stock\":1,\"categoryId\":1}",
+        "form": []
+      }
+    },
+    {
+      "_id": "b5d8aee0-a87e-457b-b1eb-d7621662b029",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "10 negative - empty name (400)",
+      "url": "http://localhost:3000/products",
+      "method": "POST",
+      "sortNum": 100000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"name\":\"\",\"price\":50,\"stock\":1,\"categoryId\":1}",
+        "form": []
+      }
+    },
+    {
+      "_id": "aa95f454-e3da-405e-a321-bc8c6b6791f3",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "11 negative - get missing id (404)",
+      "url": "http://localhost:3000/products/999999",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "671ba4d3-766c-474d-a75b-5aa73843cc84",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "12 negative - patch missing id (404)",
+      "url": "http://localhost:3000/products/999999",
+      "method": "PATCH",
+      "sortNum": 120000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"price\":100}",
+        "form": []
+      }
+    },
+    {
+      "_id": "32f4aecf-6314-4357-be95-fb8259e470d0",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "13 negative - delete missing id (404)",
+      "url": "http://localhost:3000/products/999999",
+      "method": "DELETE",
+      "sortNum": 130000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "c10e2bfa-002c-49f0-8eb3-4943049c4486",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "14 negative - stock below 0 (400)",
+      "url": "http://localhost:3000/products/1/stock",
+      "method": "PATCH",
+      "sortNum": 140000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"quantity\":-1000}",
+        "form": []
+      }
+    },
+    {
+      "_id": "a5e27c70-0a30-4a8b-8e3f-c08d2edc597c",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "15 check - stock unchanged",
+      "url": "http://localhost:3000/products/1",
+      "method": "GET",
+      "sortNum": 150000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    },
+    {
+      "_id": "e06a846a-6553-4b8c-bba7-d927f91d76b8",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "16 extra field isAdmin (400)",
+      "url": "http://localhost:3000/products",
+      "method": "POST",
+      "sortNum": 160000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\"name\":\"Hack\",\"price\":50,\"stock\":1,\"categoryId\":1,\"isAdmin\":true}",
+        "form": []
+      }
+    },
+    {
+      "_id": "6107a497-ae2d-4bc0-8646-f22b156aac3a",
+      "colId": "2a1c11b4-99bb-4c63-abfe-a4864669e604",
+      "containerId": "",
+      "name": "17 check - Hack not saved",
+      "url": "http://localhost:3000/products",
+      "method": "GET",
+      "sortNum": 170000,
+      "created": "2026-12-04T18:35:00.000Z",
+      "modified": "2026-12-04T18:35:00.000Z",
+      "headers": []
+    }
+  ]
+}
